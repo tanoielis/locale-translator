@@ -30,7 +30,7 @@ Here is the JSON to translate:
 ${jsonText}
           `.trim();
 
-					const aiResponse = await env.AI.run("@cf/meta/llama-3.1-8b-instruct-fast" as any
+					const aiResponse = await env.AI.run(env.model as any
 						, {
 							prompt,
 							max_tokens: 3000,
